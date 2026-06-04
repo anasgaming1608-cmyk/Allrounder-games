@@ -1,4 +1,9 @@
-# Allrounder-games
+let coins = 1000;
+
+function claimReward(){
+coins += 100;
+alert("100 Coins Added!");
+}# Allrounder-games
 allrounder-games/ │ ├── index.html ├── login.html ├── signup.html ├── profile.html ├── games.html │ ├── css/ │   └── style.css │ ├── js/ │   └── app.js │ └── images/     ├── logo.png     ├── ludo.png     ├── carrom.png     ├── minifire.png     └── obby.png
 <!DOCTYPE html>
 <html>
